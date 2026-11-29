@@ -2,7 +2,9 @@
 
 Install the preview, connect one model, and give your assistant a small task. You do not need to configure every optional feature first.
 
-**You need:** a Windows x64 computer or supported Android device, plus a model API account or an already running local/self-hosted model server. LocalFirst-AI does not bundle models or API credits.
+**You need for the native app:** a Windows x64 computer or supported Android device, plus a model API account or an already running local/self-hosted model server. LocalFirst-AI does not bundle models or API credits.
+
+**Using a browser instead?** Follow [Get started with LocalFirst-AI Web](docs/web-setup.md) for standalone or hosted setup on Windows and Linux.
 
 > For a paid provider, create an API key and set provider-side budgets, quotas and alerts before setup. Consumer chat subscriptions do not necessarily include API access. Read [Billing](TOKEN-USAGE-AND-BILLING.md) and [Privacy](PRIVACY.md) before sending sensitive information.
 

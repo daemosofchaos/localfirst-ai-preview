@@ -60,7 +60,7 @@ Use the [official GitHub Releases page](https://github.com/daemosofchaos/localfi
 | Android package ZIP | You want the APK with the licence and reference documents. |
 | SHA-256 manifest | Verify each downloaded file before installing or running it. |
 
-Windows is the primary desktop experience; Android has more limited device and tool coverage. No public Web, macOS or iOS package is promised. Follow [Getting started](GETTING-STARTED.md#install-localfirst-ai). If a package is not attached to the release, do not substitute an unofficial download.
+Windows is the primary desktop experience; Android has more limited device and tool coverage. Follow [Getting started](GETTING-STARTED.md#install-localfirst-ai) for the native apps or [Get started with LocalFirst-AI Web](docs/web-setup.md) for standalone and hosted Web setup. Package availability varies by release. If a package is not attached to the release, do not substitute an unofficial download.
 
 ## Your first workspace
 
